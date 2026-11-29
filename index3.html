@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctame</title>
+    <link rel="stylesheet" href="css/styles3.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">EZ</div>
+        <nav>
+            <a href="index.html">Sobre Mí</a>
+            <a href="index2.html">Proyectos</a>
+            <a href="#">contacto</a>
+            <button id="cambiar-tema">Dark Mode</button>
+        </nav>
+    </header>
+
+    <!-- info-contacto -->
+    <section id="info-contacto" class="contenedor-info">
+        <h2>Mis Datos</h2>
+        <p><strong>Nombre:</strong> Emmanuel Zapata Restrepo</p>
+        <p><strong>Correo:</strong> emmanuelzr17309@gmail.com</p>
+        <p><strong>Teléfono:</strong> +57 304 6195652</p>
+        
+        <div class="mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0690719827003!2d-75.57614462602682!3d6.2546306262314895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4428fdeb8e5eb5%3A0xdcb62a55f9e280b4!2sUniversidad%20de%20San%20Buenaventura%20Medell%C3%ADn!5e0!3m2!1ses-419!2sco!4v1795878248518!5m2!1ses-419!2sco" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </section>
+
+    <!-- Formulario -->
+    <section class="contenedor-formulario">
+        <h2>¡Ponte en contacto!</h2>
+        
+        <form action="#" method="POST">
+            <div class="campo-formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+
+            <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+:root {
+    --fondo-pagina: linear-gradient( #a7ddfd , #349aff );
+    --fondo-navbar: rgba(15, 23, 42, 0.9);
+    --fondo-tarjeta: #ffffff;
+    --texto-principal: #0f172a;
+    --texto-secundario: #475569;
+    --texto-terciario: #0258f7;
+    --boton-primario: #4c00ff;
+    --boton-secundario: #cbd5e1;
+    --boton-tema: #334155;
+    --sombra-foto: rgba(37, 99, 235, 0.25);
+}
+
+.oscuro {
+    --fondo-pagina: linear-gradient( #090d16 , #1e293b );
+    --fondo-navbar: rgba(30, 41, 59, 0.9);
+    --fondo-tarjeta: #1e293b;
+    --texto-principal: #f8fafc;
+    --texto-secundario: #94a3b8;
+    --texto-terciario: #60a5fa;
+    --boton-primario: #3b82f6;
+    --boton-secundario: rgba(255, 255, 255, 0.25);
+    --boton-tema: #0f172a;
+    --sombra-foto: rgba(96, 165, 250, 0.35);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: var(--texto-principal);
+    background: var(--fondo-pagina);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+header {
+    width: 1024px;
+    margin: 0;
+    padding: 12px 25px;
+    background-color: var(--fondo-navbar);
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #f8fafc;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #f8fafc;
+}
+
+nav a:hover {
+    color: var(--texto-terciario);
+}
+
+nav button {
+    margin-left: 20px;
+    background-color: var(--boton-tema);
+    color: #f8fafc;
+    border: 1px solid var(--boton-secundario);
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.titulo-pagina {
+    width: 1024px;
+    margin: 60px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.contenido-texto {
+    width: 600px;
+}
+
+.titulo-pagina h1 {
+    color: var(--texto-principal);
+    font-size: 44px;
+    line-height: 1.1;
+    margin: 0 0 15px 0;
+}
+
+.nombre-destacado {
+    color: var(--texto-terciario);
+}
+
+.titulo-pagina p {
+    font-size: 18px;
+    color: var(--texto-secundario);
+    margin: 0 0 10px 0;
+}
+
+.titulo-pagina .descripcion {
+    font-size: 15px;
+    color: var(--texto-secundario);
+    margin-bottom: 25px;
+    width: 480px;
+    line-height: 1.5;
+}
+
+.botones-hero {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn-principal {
+    background-color: var(--boton-primario);
+    color: var(--boton-secundario);
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: var(--texto-principal);
+    border: 1px solid var(--boton-secundario);
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.contenedor-imagen {
+    flex-shrink: 0;
+}
+
+.titulo-pagina img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--texto-terciario);
+    background-color: var(--fondo-tarjeta);
+    box-shadow: 0 0 30px var(--sombra-foto);
+    display: block;
+}
+
+.tarjetas-informacion {
+    width: 1024px;
+    margin: 60px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+/* Proyecto 6 */
+.p-6 {
+    width: 318px;
+    background-color: var(--fondo-tarjeta);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--sombra-foto);
+}
+
+.p-6 img {
+    width: 318px;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Proyecto 2 */
+.p-2 {
+    width: 318px;
+    background-color: var(--fondo-tarjeta);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--sombra-foto);
+}
+
+.p-2 img {
+    width: 318px;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Proyecto 5 */
+.p-5 {
+    width: 318px;
+    background-color: var(--fondo-tarjeta);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--sombra-foto);
+}
+
+.p-5 img {
+    width: 318px;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjetas-informacion h2 {
+    font-size: 18px;
+    color: var(--texto-terciario);
+    margin: 18px 18px 8px 18px;
+}
+
+.tarjetas-informacion p {
+    font-size: 14px;
+    color: var(--texto-secundario);
+    margin: 0 18px 18px 18px;
+    line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    body {
+        align-items: stretch;
+    }
+
+    header {
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .titulo-pagina {
+        width: 100%;
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .botones-hero {
+        justify-content: center;
+    }
+
+    .tarjetas-informacion {
+        width: 100%;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- input radio (ocultos al inicio del body) -->
+     <input type="radio" name ="navegacion" id ="tab-inicio"  class="tab-input" checked>
+     <input type="radio" name ="navegacion" id ="tab-nosotros"  class="tab-input">
+     <input type="radio" name ="navegacion" id ="tab-servicios"  class="tab-input">
+     <input type="radio" name ="navegacion" id ="tab-portafolio" class="tab-input">
+     <input type="radio" name ="navegacion" id ="tab-contacto" class="tab-input">
+
+     <!-- Header superior -->
+      <header>
+        <div class="logo-area">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.UMRIagys_DP1RcdUUdWFLQHaHa?r=0&pid=Api&h=220&P=0" alt="">
+        <h1> Mi sitio web</h1>
+        </div>
+        <div class="header-info">
+            <span>panel de control</span>
+
+        </div>
+      </header>
+
+      <!-- contenedor general de la pagina -->
+       <div class="app-container">
+        <!-- navegacion lateral(izquierdo) -->
+         <aside>
+            <h3>Menu principal</h3>
+            <label for="tab-inicio" class="tab-label">Inicio</label>
+            <label for="tab-nosotros" class="tab-label">Nosotros</label>
+            <label for="tab-servicios" class="tab-label">Servicios</label>
+            <label for="tab-portafolio" class="tab-label">portafolio</label>
+            <label for="tab-contacto" class="tab-label">Contacto</label>
+         </aside>
+         <main>
+            <!-- panel inicio -->
+            <div id="panel-inicio" class="content-panel">
+                <h2>Bienvenidos a tu tienda de electrodomésticos</h2>
+                <p>
+                    Encuentra los mejores electrodomésticos para tu hogar al mejor precio. Neveras, lavadoras, estufas, televisores y mucho más, con garantía y entrega a domicilio.
+                </p>
+
+                <!-- franja de oferta -->
+                <div class="oferta">
+                    <h3>Oferta de la semana</h3>
+                    <p>Hasta 20% de descuento en neveras y lavadoras</p>
+                    <button>Ver ofertas</button>
+                </div>
+
+                <!-- productos destacados -->
+                <h3 class="subtitulo">Productos destacados</h3>
+                <div class="destacados">
+                    <div class="producto">
+                        <h4>Nevera No Frost</h4>
+                        <p>Bajo consumo de energía y gran capacidad para toda la familia.</p>
+                        <span class="precio">Desde $1.890.000</span>
+                    </div>
+                    <div class="producto">
+                        <h4>Lavadora 60 kg</h4>
+                        <p>Carga frontal, silenciosa y con 12 programas de lavado.</p>
+                        <span class="precio">Desde $1.450.000</span>
+                    </div>
+                    <div class="producto ultimo">
+                        <h4>Smart TV 50"</h4>
+                        <p>Pantalla 4K con aplicaciones y control por voz.</p>
+                        <span class="precio">Desde $1.690.000</span>
+                    </div>
+                </div>
+
+                <!-- beneficios -->
+                <h3 class="subtitulo">¿Por qué comprar con nosotros?</h3>
+                  <ul class="beneficios">  <!-- sirve para crear listas -->
+                    <li>Garantía en todos los productos</li>
+                    <li>Envío gratis en compras superiores a $2.000.000</li>
+                    <li>Pago a cuotas sin intereses</li>
+                    <li>Servicio técnico a domicilio</li>
+                </ul>
+            </div>
+            <!-- panel Nosotros -->
+            <div id="panel-nosotros" class="content-panel">
+                <h2>Más de 10 años acompañando tu hogar</h2>
+                <p>
+                    Somos una tienda con más de 10 años de experiencia vendiendo electrodomésticos de calidad. Nuestro objetivo es hacer tu vida más fácil con productos confiables y atención cercana.
+                </p>
+
+                <!-- mision y vision -->
+                <h3 class="subtitulo">Nuestra misión y visión</h3>
+                <div class="mision-vision">
+                    <div class="caja">
+                        <h4>Misión</h4>
+                        <p>Ofrecer electrodomésticos de calidad a precios justos, con un servicio honesto que haga más cómodo el día a día de cada familia.</p>
+                    </div>
+                    <div class="caja ultima">
+                        <h4>Visión</h4>
+                        <p>Ser la tienda de electrodomésticos más confiable de la región, reconocida por su buen servicio y por cumplir lo que promete.</p>
+                    </div>
+                </div>
+
+                <!-- cifras -->
+                <h3 class="subtitulo">Nuestra trayectoria en cifras</h3>
+                <div class="cifras">
+                    <div class="cifra">
+                        <span class="numero">+10</span>
+                        <p>años de experiencia</p>
+                    </div>
+                    <div class="cifra">
+                        <span class="numero">+5.000</span>
+                        <p>clientes satisfechos</p>
+                    </div>
+                    <div class="cifra ultima">
+                        <span class="numero">+200</span>
+                        <p>productos disponibles</p>
+                    </div>
+                </div>
+
+                <!-- valores -->
+                <h3 class="subtitulo">Nuestros valores</h3>
+                <ul class="valores">
+                    <li>Honestidad con cada cliente</li>
+                    <li>Calidad en cada producto</li>
+                    <li>Compromiso con la entrega y la garantía</li>
+                    <li>Atención amable y cercana</li>
+                </ul>
+            </div>
+            <!-- panel Servicios -->
+            <div id="panel-servicios" class="content-panel">
+                <h2>Servicios para tu comodidad</h2>
+                <p>
+                    Ofrecemos venta de electrodomésticos nuevos, envíos a toda la ciudad, instalación en tu casa, servicio técnico y planes de pago a cuotas sin complicaciones.
+                </p>
+
+                <!-- tarjetas de servicios -->
+                <h3 class="subtitulo">Lo que hacemos por ti</h3>
+                <div class="servicios">
+                    <div class="servicio">
+                        <h4>Envío a domicilio</h4>
+                        <p>Llevamos tu compra hasta la puerta de tu casa en 24 a 48 horas dentro de la ciudad.</p>
+                    </div>
+                    <div class="servicio">
+                        <h4>Instalación</h4>
+                        <p>Nuestro equipo instala y deja funcionando tu electrodoméstico el mismo día de la entrega.</p>
+                    </div>
+                    <div class="servicio ultimo">
+                        <h4>Servicio técnico</h4>
+                        <p>Reparación y mantenimiento de tus equipos, con repuestos originales y garantía por escrito.</p>
+                    </div>
+                </div>
+
+                <!-- pasos para comprar -->
+                <h3 class="subtitulo">¿Cómo comprar?</h3>
+                <ol class="pasos">
+                    <li>Elige el electrodoméstico que necesitas en nuestro catálogo.</li>
+                    <li>Escríbenos por WhatsApp o visita la tienda para confirmar el precio.</li>
+                    <li>Escoge la forma de pago: contado o cuotas.</li>
+                    <li>Recibe e instala tu producto en casa.</li>
+                </ol>
+
+                <!-- aviso de pago -->
+                <div class="aviso-pago">
+                    <h3>Paga a cuotas sin intereses</h3>
+                    <p>Hasta 12 cuotas en compras desde $1.000.000. Pregunta por las condiciones en la tienda.</p>
+                </div>
+            </div>
+            <!-- panel portafolio -->
+            <div id="panel-portafolio" class="content-panel">
+                <h2>Nuestro catálogo de productos</h2>
+                <p>
+                    Conoce nuestro catálogo: neveras de bajo consumo, lavadoras de carga frontal, licuadoras, microondas, aires acondicionados y televisores inteligentes de las mejores marcas.
+                </p>
+            </div>
+            <!-- panel contacto -->
+            <div id="panel-contacto" class="content-panel">
+                <h2>Compra con nosotros, contáctanos</h2>
+                <p>
+                    Escríbenos por WhatsApp al 300 123 4567 o visítanos de lunes a sábado de 8:00 a.m. a 6:00 p.m. Con gusto te asesoramos para elegir el electrodoméstico ideal.
+                </p>
+            </div>
+         </main>
+       </div>
+       
+</body>
+</html>

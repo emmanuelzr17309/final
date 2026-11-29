@@ -1,0 +1,144 @@
+/* Variables */
+
+:root{
+    --color-fondo-pagina: linear-gradient(rgb(1, 90, 255), rgb(254, 254, 255));
+    --color-fondo-tarjetas: rgb(255, 255, 255);
+    --color-texto-pricipal: black;
+    --color-texto-secundario: rgb(97, 78, 78);
+    --color-terciario: darkblue;
+    --color-barra: rgba(92, 82, 121, 0.973);
+    --color-titulo: white;
+    --color-boton: rgb(6, 6, 61);
+
+}
+.oscuro{
+    --color-fondo-pagina: linear-gradient(rgb(7, 7, 7), rgb(253, 253, 253));
+    --color-fondo-tarjetas: rgb(255, 255, 255);
+    --color-texto-pricipal: rgb(0, 0, 0);
+    --color-texto-secundario: rgb(97, 78, 78);
+    --color-terciario: darkblue;
+    --color-barra: rgba(92, 82, 121, 0.973);
+    --color-titulo: rgb(218, 190, 190);
+    --color-boton: rgb(6, 6, 61);
+}
+
+/*Estilo general de la pagina*/
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: var(--color-texto-pricipal);
+    background: var(--color-fondo-pagina);
+
+}
+
+/*Encabezado*/
+.website{
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--color-texto-pricipal);
+    margin: 0 0 15px 0;
+}
+header{
+    width: 85%;
+    margin: 0 auto;
+    padding: 10px 25px;
+    background-color: var(--color-barra);
+    border-radius: 12px;
+    overflow: hidden; 
+}
+
+.logo{
+    float: left;
+}
+
+nav{
+    float: right;
+    margin-top: 15px;
+}
+
+nav a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--color-texto-pricipal);
+}
+
+/*Titulo de la pagina*/
+.titulo-pagina{
+    width: 85%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.titulo-pagina h1{
+    color: var(--color-titulo);
+    font-size: 48px;
+    line-height: 1.2;
+    width: 80%;
+    margin: 0 auto 20px auto;
+}
+
+.titulo-pagina p{
+    font-size: 20px;
+    color: var(--color-texto-secundario);
+    margin-bottom: 30px;
+}
+
+.titulo-pagina button{
+    background-color: var(--color-boton);
+    color: var(--color-titulo);
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* Tarjetas */
+.seccion-informacion {
+    width: 970px; /* Ancho total exacto para que quepan las 3 tarjetas y sus márgenes */
+    margin: 0 auto;
+    overflow: hidden; /* Mantiene a los elementos flotantes dentro de la sección */
+}
+
+
+.Cloud {
+    float: left;
+    width: 300px;
+    margin-right: 35px;
+    background-color: var(--color-fondo-tarjetas);
+    border-radius: 10px;
+}
+
+
+.Ciberseguridad {
+    float: left;
+    width: 300px;
+    margin-right: 35px;
+    background-color: var(--color-fondo-tarjetas);
+    border-radius: 10px;
+}
+
+
+.Datos {
+    float: left;
+    width: 300px;
+    margin-right: 0;
+    background-color: var(--color-fondo-tarjetas);
+    border-radius: 10px;
+}
+
+
+.seccion-informacion h2 {
+    font-size: 18px;
+    color: var(--color-terciario);
+    margin: 18px 18px 8px 18px; 
+}
+
+.seccion-informacion p {
+    font-size: 15px;
+    color: var(--color-texto-pricipal);
+    margin: 0 18px 18px 18px;
+}
