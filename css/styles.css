@@ -12,7 +12,7 @@
 }
 
 .oscuro {
-    --fondo-pagina: linear-gradient( #090d16 , #1e293b );
+    --fondo-pagina: linear-gradient( #090d16 , #434547 );
     --fondo-navbar: rgba(30, 41, 59, 0.9);
     --fondo-tarjeta: #1e293b;
     --texto-principal: #f8fafc;
@@ -164,9 +164,9 @@ nav button {
     display: flex;
     justify-content: space-between;
     gap: 35px;
+    flex-wrap: wrap;
 }
 
-/* Proyecto 6 */
 .p-6 {
     width: 318px;
     background-color: var(--fondo-tarjeta);
@@ -182,7 +182,6 @@ nav button {
     display: block;
 }
 
-/* Proyecto 2 */
 .p-2 {
     width: 318px;
     background-color: var(--fondo-tarjeta);
@@ -198,7 +197,6 @@ nav button {
     display: block;
 }
 
-/* Proyecto 5 */
 .p-5 {
     width: 318px;
     background-color: var(--fondo-tarjeta);
@@ -227,6 +225,40 @@ nav button {
     line-height: 1.4;
 }
 
+@media (max-width: 1024px) {
+    header, 
+    .tarjetas-informacion, 
+    .titulo-pagina {
+        width: 90%;
+    }
+
+    .contenido-texto,
+    .titulo-pagina .descripcion {
+        width: 100%;
+    }
+
+    .tarjetas-informacion {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 1024px) {
+    header, 
+    .tarjetas-informacion, 
+    .titulo-pagina {
+        width: 90%;
+    }
+
+    .contenido-texto,
+    .titulo-pagina .descripcion {
+        width: 100%;
+    }
+
+    .tarjetas-informacion {
+        justify-content: center;
+    }
+}
+
 @media (max-width: 768px) {
     body {
         align-items: stretch;
@@ -238,10 +270,22 @@ nav button {
         gap: 15px;
     }
 
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a,
+    nav button {
+        margin-left: 0;
+    }
+
     .titulo-pagina {
         width: 100%;
         flex-direction: column-reverse;
         text-align: center;
+        margin: 30px 0;
     }
 
     .botones-hero {
@@ -251,5 +295,14 @@ nav button {
     .tarjetas-informacion {
         width: 100%;
         flex-direction: column;
+        align-items: center;
+        margin: 30px 0;
+    }
+    
+    .p-6,
+    .p-2,
+    .p-5 {
+        width: 90%;
+        max-width: 350px;
     }
 }

@@ -9,11 +9,6 @@
     --boton-secundario: #cbd5e1;
     --boton-tema: #334155;
     --sombra-foto: rgba(37, 99, 235, 0.25);
-    --ancho-principal: 1024px;
-    --ancho-tarjeta: 318px;
-    --padding-cuerpo: 20px;
-    --padding-header: 12px 25px;
-    --padding-boton: 12px 24px;
 }
 
 .oscuro {
@@ -27,21 +22,13 @@
     --boton-secundario: rgba(255, 255, 255, 0.25);
     --boton-tema: #0f172a;
     --sombra-foto: rgba(96, 165, 250, 0.35);
-    --ancho-principal: 1024px;
-    --ancho-tarjeta: 318px;
-    --padding-cuerpo: 20px;
-    --padding-header: 12px 25px;
-    --padding-boton: 12px 24px;
 }
 
-* {
-    box-sizing: border-box;
-}
 
 body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
-    padding: var(--padding-cuerpo);
+    padding: 20px;
     color: var(--texto-principal);
     background: var(--fondo-pagina);
     min-height: 100vh;
@@ -51,9 +38,9 @@ body {
 }
 
 header {
-    width: var(--ancho-principal);
+    width: 1024px;
     margin: 0;
-    padding: var(--padding-header);
+    padding: 12px 25px;
     background-color: var(--fondo-navbar);
     border-radius: 12px;
     display: flex;
@@ -93,7 +80,7 @@ nav button {
 }
 
 .tarjetas-informacion {
-    width: var(--ancho-principal);
+    width: 1024px;
     margin: 30px 0;
     display: flex;
     justify-content: space-between;
@@ -102,7 +89,7 @@ nav button {
 }
 
 .p-1 {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     background-color: var(--fondo-tarjeta);
     border-radius: 10px;
     overflow: hidden;
@@ -110,14 +97,14 @@ nav button {
 }
 
 .p-1 img {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     height: 140px;
     object-fit: cover;
     display: block;
 }
 
 .p-2 {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     background-color: var(--fondo-tarjeta);
     border-radius: 10px;
     overflow: hidden;
@@ -125,14 +112,14 @@ nav button {
 }
 
 .p-2 img {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     height: 140px;
     object-fit: cover;
     display: block;
 }
 
 .p-3 {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     background-color: var(--fondo-tarjeta);
     border-radius: 10px;
     overflow: hidden;
@@ -140,14 +127,14 @@ nav button {
 }
 
 .p-3 img {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     height: 140px;
     object-fit: cover;
     display: block;
 }
 
 .p-4 {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     background-color: var(--fondo-tarjeta);
     border-radius: 10px;
     overflow: hidden;
@@ -155,14 +142,14 @@ nav button {
 }
 
 .p-4 img {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     height: 140px;
     object-fit: cover;
     display: block;
 }
 
 .p-5 {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     background-color: var(--fondo-tarjeta);
     border-radius: 10px;
     overflow: hidden;
@@ -170,14 +157,14 @@ nav button {
 }
 
 .p-5 img {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     height: 140px;
     object-fit: cover;
     display: block;
 }
 
 .p-6 {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     background-color: var(--fondo-tarjeta);
     border-radius: 10px;
     overflow: hidden;
@@ -185,7 +172,7 @@ nav button {
 }
 
 .p-6 img {
-    width: var(--ancho-tarjeta);
+    width: 318px;
     height: 140px;
     object-fit: cover;
     display: block;
@@ -207,7 +194,7 @@ nav button {
 #contacto {
     background-color: var(--boton-primario);
     border: none;
-    padding: var(--padding-boton);
+    padding: 12px 24px;
     border-radius: 8px;
     cursor: pointer;
     margin: 40px 0;
