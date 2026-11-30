@@ -3,7 +3,7 @@ body {
   color: #333;
 }
 
-/* Encabezado */
+/* header */
 .header {
   display: flex;
   justify-content: space-between;
@@ -38,7 +38,6 @@ body {
   font-weight: bold;
 }
 
-/* Estructura principal */
 .contenedor-principal {
   display: grid;
   grid-template-columns: 1fr 300px;
@@ -137,7 +136,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background-color: #ae00ff; 
+  background-color: #3a323d; 
 }
 
 
@@ -149,7 +148,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background-color: #fc0202; 
+  background-color: #463e3e; 
 }
 
 .catalogo3 {
@@ -160,7 +159,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background-color: #91ff00; 
+  background-color: #3c3f38; 
 }
 
 .catalogo img {
@@ -216,7 +215,7 @@ body {
   color: white;
 }
 
-/* Pie de la pagina */
+/* footer */
 .footer {
   background-color: #0f172a;
   color: #94a3b8;
