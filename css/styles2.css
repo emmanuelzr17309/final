@@ -198,11 +198,11 @@ nav button {
     border-radius: 8px;
     cursor: pointer;
     margin: 40px 0;
-}
-
-#contacto a {
-    color: #ffffff;
+    
+    display: inline-block; 
     text-decoration: none;
+    
+    color: #ffffff; 
     font-weight: bold;
     font-size: 15px;
 }
